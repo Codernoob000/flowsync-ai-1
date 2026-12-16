@@ -2,6 +2,7 @@ __pycache__/
 *.pyc
 .env
 .env.*
+!.env.example
 # Allow backend/model.pkl for deployment (it's small and needed by AI engine)
 /*.pkl
 .vscode/
